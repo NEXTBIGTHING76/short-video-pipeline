@@ -1,0 +1,10 @@
+{
+  "captions": [
+    {"start_seconds": 0, "end_seconds": 3, "text": "Your phone can lose battery health without using it."},
+    {"start_seconds":": 3, "end_seconds": 8, "text": "The hidden culprit is heat, especially when charging."},
+    {"start_seconds": 8, "end_seconds": 15, "text": "High temperatures speed up unwanted reactions."},
+    {"start_seconds": 15, "end_seconds": 22, "text": "Repeated heat exposure can gradually wear the battery faster."},
+    {"start_seconds": 22, "end_seconds": 27, "text": "Keep it out of direct sun; let it cool before charging."},
+    {"start_seconds": 27, "end_seconds": 30, "text": "Cooler charging is kinder charging."}
+  ]
+}

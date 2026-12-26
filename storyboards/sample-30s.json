@@ -1,0 +1,74 @@
+{
+  "title": "Why your phone battery hates heat",
+  "script": "scripts/sample-30s.md",
+  "runtime_seconds": 30,
+  "frame": {"width": 1080, "height": 1920, "aspect": "9:16"},
+  "shots": [
+    {
+      "id": "hook",
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "script_beat": "Your phone can lose battery health without you using it.",
+      "visual": "Phone resting on a sunny car dashboard; subtle heat shimmer suggests warmth without showing a real device overheating.",
+      "camera": "Tight overhead close-up; slow 5 cm push-in; keep the phone centered in the vertical safe area.",
+      "lighting": "Hard warm sunlight from upper left; preserve screen detail and avoid clipped highlights.",
+      "audio": "Voiceover begins immediately; quiet cabin tone, then a soft single transition tick at the cut.",
+      "on_screen_text": "HEAT ADDS UP"
+    },
+    {
+      "id": "setup",
+      "start_seconds": 3,
+      "end_seconds": 8,
+      "script_beat": "The hidden culprit is heat, especially when a phone is charging.",
+      "visual": "Charging symbol appears beside the phone; warm color gradually enters the frame.",
+      "camera": "Locked medium close-up; rack focus from cable connector to charging icon.",
+      "lighting": "Warm practical from frame right; soft neutral fill keeps the product readable.",
+      "audio": "Continue clean voiceover; restrained charging chime under the word 'charging', mixed quietly.",
+      "on_screen_text": "HEAT + CHARGING"
+    },
+    {
+      "id": "escalation",
+      "start_seconds": 8,
+      "end_seconds": 15,
+      "script_beat": "Inside, lithium-ion cells rely on carefully balanced chemistry. High temperatures speed up unwanted reactions.",
+      "visual": "Simple labeled cell cross-section; reaction arrows accelerate as the temperature indicator rises.",
+      "camera": "Straight-on graphic; gentle 3% scale-up, no fast flashing or tiny labels.",
+      "lighting": "Even graphic lighting with a cool base and a restrained amber temperature accent.",
+      "audio": "Voiceover stays foregrounded; low soft pulse builds under the explanation, no alarm sound.",
+      "on_screen_text": "HEAT CAN SPEED UP WEAR"
+    },
+    {
+      "id": "payoff",
+      "start_seconds": 15,
+      "end_seconds": 22,
+      "script_beat": "That doesn’t mean one hot day ruins your phone. Repeated heat exposure can gradually wear the battery faster.",
+      "visual": "Graphic pulls back to a calendar; several warm days accumulate, then the frame settles on a battery icon.",
+      "camera": "Slow pull-back from cell graphic to full vertical calendar composition.",
+      "lighting": "Amber accent softens to neutral daylight; preserve contrast on the battery icon.",
+      "audio": "Pulse resolves at the reassurance; keep a brief natural pause after 'phone'.",
+      "on_screen_text": "REPEATED EXPOSURE MATTERS"
+    },
+    {
+      "id": "application",
+      "start_seconds": 22,
+      "end_seconds": 27,
+      "script_beat": "Keep it out of direct sun, and let a hot phone cool before charging.",
+      "visual": "Hand moves the phone from sunlight into shade; a cable is set aside while the device cools.",
+      "camera": "Medium close-up at tabletop height; one smooth lateral move follows the hand.",
+      "lighting": "Soft shaded daylight; clear separation between sunlit and shaded areas.",
+      "audio": "Light cloth movement and room tone beneath the voice; avoid implying an exact cooling time.",
+      "on_screen_text": "SHADE FIRST. COOL, THEN CHARGE."
+    },
+    {
+      "id": "close",
+      "start_seconds": 27,
+      "end_seconds": 30,
+      "script_beat": "Cooler charging is kinder charging.",
+      "visual": "Minimal end card with phone in shade and the final takeaway; leave clean space for platform UI.",
+      "camera": "Static centered composition; hold long enough to read.",
+      "lighting": "Balanced neutral light with a subtle cool edge; no flicker.",
+      "audio": "Voiceover lands cleanly; short soft musical resolve and a quiet tail.",
+      "on_screen_text": "COOLER CHARGING IS KINDER CHARGING"
+    }
+  ]
+}

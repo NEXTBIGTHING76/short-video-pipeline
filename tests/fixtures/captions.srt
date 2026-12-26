@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:03,000
+Your phone can lose battery health without using it.
+
+2
+00:00:03,000 --> 00:00:08,000
+The hidden culprit is heat, especially when charging.
+
+3
+00:00:08,000 --> 00:00:15,000
+High temperatures speed up unwanted reactions.
+
+4
+00:00:15,000 --> 00:00:22,000
+Repeated heat exposure can gradually wear the battery faster.
+
+5
+00:00:22,000 --> 00:00:27,000
+Keep it out of direct sun; let it cool before charging.
+
+6
+00:00:27,000 --> 00:00:30,000
+Cooler charging is kinder charging.
